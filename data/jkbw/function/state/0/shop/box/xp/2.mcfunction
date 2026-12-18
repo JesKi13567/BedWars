@@ -1,23 +1,23 @@
 setblock 10110221 5 10110222 black_shulker_box[facing=north]{Items: [\
-{Slot: 0b, id: "stone_sword", count: 1, components: {custom_data: {jkbw: ["shop", "item", "stone_sword"]}}}, \
-{Slot: 1b, id: "iron_sword", count: 1, components: {custom_data: {jkbw: ["shop", "item", "iron_sword"]}}}, \
-{Slot: 2b, id: "diamond_sword", count: 1, components: {custom_data: {jkbw: ["shop", "item", "diamond_sword"]}}}, \
-{Slot: 3b, id: "stick", count: 1, components: {custom_data: {jkbw: ["shop", "item", "stick"]}, enchantments: {knockback: 1}}}, \
-{Slot: 4b, id: "shield", count: 1, components: {custom_data: {jkbw: ["shop", "item", "shield"]}}}, \
-{Slot: 5b, id: "bow", count: 1, components: {custom_data: {jkbw: ["shop", "item", "bow1"]}}}, \
-{Slot: 6b, id: "bow", count: 1, components: {custom_data: {jkbw: ["shop", "item", "bow2"]}, enchantments: {power: 1}}}, \
-{Slot: 7b, id: "bow", count: 1, components: {custom_data: {jkbw: ["shop", "item", "bow3"]}, enchantments: {power: 1, punch: 1}}}, \
-{Slot: 8b, id: "arrow", count: 8, components: {custom_data: {jkbw: ["shop", "item", "arrow"]}}}, \
-{Slot: 9b, id: "stone_spear", count: 1, components: {custom_data: {jkbw: ["shop", "item", "stone_spear"]}}}, \
-{Slot: 10b, id: "iron_spear", count: 1, components: {custom_data: {jkbw: ["shop", "item", "iron_spear"]}}}, \
-{Slot: 11b, id: "diamond_spear", count: 1, components: {custom_data: {jkbw: ["shop", "item", "diamond_spear"]}}}, \
-{Slot: 14b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "item", "potion_speed"]}, potion_contents: {custom_effects: [{duration: 900, id: "speed", amplifier: 1}]}, custom_name: {translate: "item.minecraft.potion.effect.swiftness", italic: false}}}, \
-{Slot: 15b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "item", "potion_jump"]}, potion_contents: {custom_effects: [{duration: 900, id: "jump_boost", amplifier: 4}]}, custom_name: {translate: "item.minecraft.potion.effect.leaping", italic: false}}}, \
-{Slot: 16b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "item", "potion_invisibility"]}, potion_contents: {custom_effects: [{duration: 600, id: "invisibility", amplifier: 0}]}, custom_name: {translate: "item.minecraft.potion.effect.invisibility", italic: false}}}, \
-{Slot: 17b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "item", "potion_luck"]}, potion_contents: {custom_effects: [{duration: 600, id: "luck", amplifier: 0}]}, custom_name: {translate: "item.minecraft.potion.effect.luck", italic: false}}}, \
-{Slot: 18b, id: "chainmail_boots", count: 1, components: {custom_data: {jkbw: ["shop", "item", "armor_chain"]}, attribute_modifiers: []}}, \
-{Slot: 19b, id: "iron_boots", count: 1, components: {custom_data: {jkbw: ["shop", "item", "armor_iron"]}, attribute_modifiers: []}}, \
-{Slot: 20b, id: "diamond_boots", count: 1, components: {custom_data: {jkbw: ["shop", "item", "armor_diamond"]}, attribute_modifiers: []}}, \
+{Slot: 0b, id: "stone_sword", count: 1, components: {custom_data: {jkbw: ["shop", "item", "stone_sword"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 1b, id: "iron_sword", count: 1, components: {custom_data: {jkbw: ["shop", "item", "iron_sword"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 2b, id: "diamond_sword", count: 1, components: {custom_data: {jkbw: ["shop", "item", "diamond_sword"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 3b, id: "stick", count: 1, components: {custom_data: {jkbw: ["shop", "item", "stick"]}, enchantments: {knockback: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 4b, id: "shield", count: 1, components: {custom_data: {jkbw: ["shop", "item", "shield"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 5b, id: "bow", count: 1, components: {custom_data: {jkbw: ["shop", "item", "bow1"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 6b, id: "bow", count: 1, components: {custom_data: {jkbw: ["shop", "item", "bow2"]}, enchantments: {power: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 7b, id: "bow", count: 1, components: {custom_data: {jkbw: ["shop", "item", "bow3"]}, enchantments: {power: 1, punch: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 8b, id: "arrow", count: 8, components: {custom_data: {jkbw: ["shop", "item", "arrow"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 9b, id: "stone_spear", count: 1, components: {custom_data: {jkbw: ["shop", "item", "stone_spear"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 10b, id: "iron_spear", count: 1, components: {custom_data: {jkbw: ["shop", "item", "iron_spear"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 11b, id: "diamond_spear", count: 1, components: {custom_data: {jkbw: ["shop", "item", "diamond_spear"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 14b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "item", "potion_speed"]}, potion_contents: {custom_effects: [{duration: 900, id: "speed", amplifier: 1}]}, custom_name: {translate: "item.minecraft.potion.effect.swiftness", italic: false}, tooltip_display: {split_lines: false}}}, \
+{Slot: 15b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "item", "potion_jump"]}, potion_contents: {custom_effects: [{duration: 900, id: "jump_boost", amplifier: 4}]}, custom_name: {translate: "item.minecraft.potion.effect.leaping", italic: false}, tooltip_display: {split_lines: false}}}, \
+{Slot: 16b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "item", "potion_invisibility"]}, potion_contents: {custom_effects: [{duration: 600, id: "invisibility", amplifier: 0}]}, custom_name: {translate: "item.minecraft.potion.effect.invisibility", italic: false}, tooltip_display: {split_lines: false}}}, \
+{Slot: 17b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "item", "potion_luck"]}, potion_contents: {custom_effects: [{duration: 600, id: "luck", amplifier: 0}]}, custom_name: {translate: "item.minecraft.potion.effect.luck", italic: false}, tooltip_display: {split_lines: false}}}, \
+{Slot: 18b, id: "chainmail_boots", count: 1, components: {custom_data: {jkbw: ["shop", "item", "armor_chain"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 19b, id: "iron_boots", count: 1, components: {custom_data: {jkbw: ["shop", "item", "armor_iron"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 20b, id: "diamond_boots", count: 1, components: {custom_data: {jkbw: ["shop", "item", "armor_diamond"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
 ]}
 
 item modify block 10110221 5 10110222 container.0 {type: "set_lore", entity: "this", mode: "replace_all", lore: [\

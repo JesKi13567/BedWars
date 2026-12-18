@@ -1,23 +1,23 @@
 setblock 10110219 4 10110222 white_shulker_box[facing=north]{Items: [\
-{Slot: 0b, id: "tnt", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "tnt"]}}}, \
-{Slot: 1b, id: "blaze_rod", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "platform"]}}}, \
-{Slot: 2b, id: "string", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "trap"]}}}, \
-{Slot: 3b, id: "bricks", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "wall"]}}}, \
-{Slot: 4b, id: "ice", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "ice"]}}}, \
-{Slot: 5b, id: "paper", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "back_scroll"]}}}, \
-{Slot: 6b, id: "compass", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "compass"]}}}, \
-{Slot: 7b, id: "ender_pearl", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "pearl"]}}}, \
-{Slot: 8b, id: "ender_pearl", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "pearl"]}}}, \
-{Slot: 9b, id: "fire_charge", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "fireball"]}}}, \
-{Slot: 10b, id: "egg", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "egg"]}}}, \
-{Slot: 11b, id: "golden_apple", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_apple"]}}}, \
-{Slot: 12b, id: "wind_charge", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "wind_charge"]}}}, \
-{Slot: 13b, id: "happy_ghast_spawn_egg", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "happy_ghast"]}}}, \
-{Slot: 14b, id: "prismarine_shard", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "anti_arrow"]}}}, \
-{Slot: 18b, id: "iron_ingot", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "iron"]}}}, \
-{Slot: 19b, id: "gold_ingot", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "gold"]}}}, \
-{Slot: 20b, id: "diamond", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond"]}}}, \
-{Slot: 21b, id: "emerald", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "emerald"]}}}, \
+{Slot: 0b, id: "tnt", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "tnt"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 1b, id: "blaze_rod", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "platform"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 2b, id: "string", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "trap"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 3b, id: "bricks", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "wall"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 4b, id: "ice", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "ice"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 5b, id: "paper", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "back_scroll"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 6b, id: "compass", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "compass"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 7b, id: "ender_pearl", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "pearl"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 8b, id: "ender_pearl", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "pearl"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 9b, id: "fire_charge", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "fireball"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 10b, id: "egg", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "egg"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 11b, id: "golden_apple", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_apple"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 12b, id: "wind_charge", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "wind_charge"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 13b, id: "happy_ghast_spawn_egg", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "happy_ghast"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 14b, id: "prismarine_shard", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "anti_arrow"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 18b, id: "iron_ingot", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "iron"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 19b, id: "gold_ingot", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "gold"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 20b, id: "diamond", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 21b, id: "emerald", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "emerald"]}, tooltip_display: {split_lines: false}}}, \
 ]}
 
 item modify block 10110219 4 10110222 container.0 {type: "set_lore", entity: "this", mode: "replace_all", lore: [\

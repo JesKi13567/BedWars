@@ -1,24 +1,24 @@
 setblock 10110221 4 10110222 white_shulker_box[facing=north]{Items: [\
-{Slot: 0b, id: "leather_helmet", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "leather_helmet"]}, enchantments: {protection: 1}}}, \
-{Slot: 1b, id: "leather_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "leather_chestplate"]}, enchantments: {protection: 1}}}, \
-{Slot: 2b, id: "leather_leggings", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "leather_leggings"]}, enchantments: {protection: 1}}}, \
-{Slot: 3b, id: "leather_boots", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "leather_boots"]}, enchantments: {protection: 1}}}, \
-{Slot: 4b, id: "chainmail_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "chainmail_chestplate"]}, enchantments: {protection: 3}}}, \
-{Slot: 5b, id: "iron_boots", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "iron_boots"]}, enchantments: {protection: 1}, attribute_modifiers: [{id: "knockback_resistance", type: "knockback_resistance", operation: "add_value", amount: 10, slot: "feet"}]}}, \
-{Slot: 9b, id: "golden_helmet", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_helmet"]}, enchantments: {protection: 2}}}, \
-{Slot: 10b, id: "golden_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_chestplate"]}, enchantments: {protection: 5}}}, \
-{Slot: 11b, id: "golden_leggings", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_leggings"]}, enchantments: {protection: 3}}}, \
-{Slot: 12b, id: "golden_boots", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_boots"]}, enchantments: {protection: 2}}}, \
-{Slot: 13b, id: "diamond_helmet", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond_helmet"]}, enchantments: {aqua_affinity: 1, respiration: 1, projectile_protection: 1}}}, \
-{Slot: 14b, id: "diamond_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond_chestplate"]}, enchantments: {blast_protection: 1, projectile_protection: 1, thorns: 1}}}, \
-{Slot: 15b, id: "diamond_leggings", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond_leggings"]}, enchantments: {fire_protection: 1, blast_protection: 1, thorns: 1}}}, \
-{Slot: 16b, id: "diamond_boots", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond_boots"]}, enchantments: {feather_falling: 1, depth_strider: 1}}}, \
-{Slot: 18b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_speed"]}, potion_contents: "swiftness"}}, \
-{Slot: 19b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_jump"]}, potion_contents: "strong_leaping"}}, \
-{Slot: 20b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_strength"]}, potion_contents: "strength"}}, \
-{Slot: 21b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_healing"]}, potion_contents: "healing"}}, \
-{Slot: 22b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_healing2"]}, potion_contents: "strong_healing"}}, \
-{Slot: 23b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_regen"]}, potion_contents: "regeneration"}}, \
+{Slot: 0b, id: "leather_helmet", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "leather_helmet"]}, enchantments: {protection: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 1b, id: "leather_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "leather_chestplate"]}, enchantments: {protection: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 2b, id: "leather_leggings", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "leather_leggings"]}, enchantments: {protection: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 3b, id: "leather_boots", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "leather_boots"]}, enchantments: {protection: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 4b, id: "chainmail_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "chainmail_chestplate"]}, enchantments: {protection: 3}, tooltip_display: {split_lines: false}}}, \
+{Slot: 5b, id: "iron_boots", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "iron_boots"]}, enchantments: {protection: 1}, attribute_modifiers: [{id: "knockback_resistance", type: "knockback_resistance", operation: "add_value", amount: 10, slot: "feet"}], tooltip_display: {split_lines: false}}}, \
+{Slot: 9b, id: "golden_helmet", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_helmet"]}, enchantments: {protection: 2}, tooltip_display: {split_lines: false}}}, \
+{Slot: 10b, id: "golden_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_chestplate"]}, enchantments: {protection: 5}, tooltip_display: {split_lines: false}}}, \
+{Slot: 11b, id: "golden_leggings", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_leggings"]}, enchantments: {protection: 3}, tooltip_display: {split_lines: false}}}, \
+{Slot: 12b, id: "golden_boots", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_boots"]}, enchantments: {protection: 2}, tooltip_display: {split_lines: false}}}, \
+{Slot: 13b, id: "diamond_helmet", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond_helmet"]}, enchantments: {aqua_affinity: 1, respiration: 1, projectile_protection: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 14b, id: "diamond_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond_chestplate"]}, enchantments: {blast_protection: 1, projectile_protection: 1, thorns: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 15b, id: "diamond_leggings", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond_leggings"]}, enchantments: {fire_protection: 1, blast_protection: 1, thorns: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 16b, id: "diamond_boots", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "diamond_boots"]}, enchantments: {feather_falling: 1, depth_strider: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 18b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_speed"]}, potion_contents: "swiftness", tooltip_display: {split_lines: false}}}, \
+{Slot: 19b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_jump"]}, potion_contents: "strong_leaping", tooltip_display: {split_lines: false}}}, \
+{Slot: 20b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_strength"]}, potion_contents: "strength", tooltip_display: {split_lines: false}}}, \
+{Slot: 21b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_healing"]}, potion_contents: "healing", tooltip_display: {split_lines: false}}}, \
+{Slot: 22b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_healing2"]}, potion_contents: "strong_healing", tooltip_display: {split_lines: false}}}, \
+{Slot: 23b, id: "potion", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "potion_regen"]}, potion_contents: "regeneration", tooltip_display: {split_lines: false}}}, \
 ]}
 
 item modify block 10110221 4 10110222 container.0 {type: "set_lore", entity: "this", mode: "replace_all", lore: [\

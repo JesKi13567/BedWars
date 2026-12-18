@@ -1,8 +1,8 @@
 setblock 10110210 5 10110222 shulker_box[facing=north]{Items: [\
-{Slot: 0b, id: "tripwire_hook", count: 1, components: {custom_data: {jkbw: ["shop", "team", "is_trap"]}}}, \
-{Slot: 1b, id: "feather", count: 1, components: {custom_data: {jkbw: ["shop", "team", "defend"]}}}, \
-{Slot: 2b, id: "redstone_torch", count: 1, components: {custom_data: {jkbw: ["shop", "team", "alarm"]}}}, \
-{Slot: 3b, id: "iron_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "mining_fatigue"]}, attribute_modifiers: []}}, \
+{Slot: 0b, id: "tripwire_hook", count: 1, components: {custom_data: {jkbw: ["shop", "team", "is_trap"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 1b, id: "feather", count: 1, components: {custom_data: {jkbw: ["shop", "team", "defend"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 2b, id: "redstone_torch", count: 1, components: {custom_data: {jkbw: ["shop", "team", "alarm"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 3b, id: "iron_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "mining_fatigue"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
 {Slot: 9b, id: "tripwire_hook", count: 1, components: {custom_data: {jkbw: ["shop"]}, tooltip_display: {hide_tooltip: true}}}, \
 {Slot: 10b, id: "feather", count: 1, components: {custom_data: {jkbw: ["shop"]}, tooltip_display: {hide_tooltip: true}}}, \
 {Slot: 11b, id: "redstone_torch", count: 1, components: {custom_data: {jkbw: ["shop"]}, tooltip_display: {hide_tooltip: true}}}, \

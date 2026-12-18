@@ -1,16 +1,16 @@
 setblock 10110222 4 10110222 black_shulker_box[facing=north]{Items: [\
-{Slot: 0b, id: "cut_sandstone", count: 16, components: {custom_data: {jkbw: ["shop", "urf", "cut_sandstone"]}}}, \
-{Slot: 1b, id: "end_stone", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "end_stone"]}}}, \
-{Slot: 2b, id: "packed_ice", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "packed_ice"]}}}, \
-{Slot: 3b, id: "glowstone", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "glowstone"]}}}, \
-{Slot: 4b, id: "ladder", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "ladder"]}}}, \
-{Slot: 5b, id: "cobweb", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "cobweb"]}}}, \
-{Slot: 6b, id: "glass", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "glass"]}}}, \
-{Slot: 7b, id: "chest", count: 2, components: {custom_data: {jkbw: ["shop", "urf", "chest"]}}}, \
-{Slot: 8b, id: "ender_chest", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "ender_chest"]}}}, \
-{Slot: 9b, id: "stone_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "stone_pickaxe"]}, enchantments: {efficiency: 1}}}, \
-{Slot: 10b, id: "iron_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "iron_pickaxe"]}, enchantments: {efficiency: 1}}}, \
-{Slot: 11b, id: "golden_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_pickaxe"]}, enchantments: {efficiency: 1}}}, \
+{Slot: 0b, id: "cut_sandstone", count: 16, components: {custom_data: {jkbw: ["shop", "urf", "cut_sandstone"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 1b, id: "end_stone", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "end_stone"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 2b, id: "packed_ice", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "packed_ice"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 3b, id: "glowstone", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "glowstone"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 4b, id: "ladder", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "ladder"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 5b, id: "cobweb", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "cobweb"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 6b, id: "glass", count: 4, components: {custom_data: {jkbw: ["shop", "urf", "glass"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 7b, id: "chest", count: 2, components: {custom_data: {jkbw: ["shop", "urf", "chest"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 8b, id: "ender_chest", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "ender_chest"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 9b, id: "stone_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "stone_pickaxe"]}, enchantments: {efficiency: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 10b, id: "iron_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "iron_pickaxe"]}, enchantments: {efficiency: 1}, tooltip_display: {split_lines: false}}}, \
+{Slot: 11b, id: "golden_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "urf", "golden_pickaxe"]}, enchantments: {efficiency: 1}, tooltip_display: {split_lines: false}}}, \
 ]}
 
 item modify block 10110222 4 10110222 container.0 {type: "set_lore", entity: "this", mode: "replace_all", lore: [\

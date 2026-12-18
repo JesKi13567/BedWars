@@ -1,18 +1,18 @@
 name: Release
 
 # 提交信息必须是：release-v<包版本>-<游戏版本标签>，例如
-#   release-v1.2.3-MC26.3
-#   release-v1.2.3-MC26.3-26.4
+#   release-v1.2.3-MC26.4
+#   release-v1.2.3-MC26.4-27.1
 #   release-v1.2.3-MC1.21.11+
 #   release-v1.2.3-MC1.21.11~26.1.x
 # 不符合该格式的提交（缺少 release- 前缀、缺少游戏版本标签、带空格等）不会打包。
 # 规则：
-#   · tag 只取 v<版本> 部分（release-v1.2.3-MC26.3 → 打 tag v1.2.3）
-#   · 游戏版本标签原样保留，用于资产名 jkbw.<tag>.For.<游戏版本标签>.zip
-#   · tag 已存在时，把新的 zip 追加到同一个 Release（同名资产覆盖）
-#   · 首次为该 tag 建 Release 时，备注取 update_log.md 里对应版本的一节；
-#     找不到则取文件最上面的一节
-
+#   · tag 只取 v<版本> 部分（release-v1.2.3-MC26.4 → 打 tag v1.2.3）
+#   · 游戏版本标签原样保留，用于资产名 <包名>.<tag>.For.<游戏版本标签>.zip
+#   · 默认分支：Release 不存在则新建，存在则覆盖上传资产
+#   · 非默认分支：只打包；Release 已由默认分支创建时覆盖上传资产，否则跳过（不报错）
+#   · Release 备注优先取 update_log.md 里对应版本的一节，找不到或没有该文件则自动生成
+# 本仓库是单包仓库：整个仓库打一个 zip。
 on:
   push:
     branches: ["**"]
@@ -23,73 +23,119 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # ===== 单包仓库（jkbw）：整个仓库打一个 zip =====
+      SINGLE_PACKAGE: "jkbw"
+      SINGLE_PREFIX: ""
     steps:
-      - name: Checkout
+      - name: 检出
         uses: actions/checkout@v4
 
-      - name: Parse commit message
-        id: parse
+      - name: 解析版本
+        id: version
         env:
           COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           subject="$(printf '%s\n' "$COMMIT_MESSAGE" | head -n 1)"
-          if [[ ! "$subject" =~ ^release-(v[0-9]+(\.[0-9]+)*)-([A-Za-z0-9._+~-]+)$ ]]; then
-            echo "提交信息不是 release-v<包版本>-<游戏版本标签>，跳过。"
+          subject="${subject%$'\r'}"
+          if [[ "$subject" =~ ^release-(v[0-9]+(\.[0-9]+)*)-([A-Za-z0-9._+~-]+)$ ]]; then
+            echo "tag=${BASH_REMATCH[1]}" >> "$GITHUB_OUTPUT"
+            echo "mc=${BASH_REMATCH[3]}" >> "$GITHUB_OUTPUT"
+            echo "游戏版本=${BASH_REMATCH[3]}，tag=${BASH_REMATCH[1]}"
+          elif [[ "$subject" == release-* ]]; then
+            echo "::warning::提交信息以 release- 开头但格式不对，跳过：$subject"
+            echo "tag=" >> "$GITHUB_OUTPUT"
+            echo "mc=" >> "$GITHUB_OUTPUT"
+          else
+            echo "tag=" >> "$GITHUB_OUTPUT"
+            echo "mc=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 打包
+        if: steps.version.outputs.tag != ''
+        run: |
+          set -euo pipefail
+          rm -rf dist
+          mkdir -p dist
+          if [ -n "$SINGLE_PREFIX" ]; then
+            git archive --format=zip --prefix="$SINGLE_PREFIX" -o "dist/${SINGLE_PACKAGE}.zip" HEAD
+          else
+            git archive --format=zip -o "dist/${SINGLE_PACKAGE}.zip" HEAD
+          fi
+          echo "包：dist/${SINGLE_PACKAGE}.zip（HEAD）"
+          ls -lh dist
+
+      - name: 发布 Release
+        if: steps.version.outputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+          MC: ${{ steps.version.outputs.mc }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          COMMIT_SHA: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+
+          is_default=false
+          if [ "$GITHUB_REF" = "refs/heads/$DEFAULT_BRANCH" ]; then
+            is_default=true
+          fi
+          can_upload=false
+          if [ "$is_default" = true ] || gh release view "$TAG" >/dev/null 2>&1; then
+            can_upload=true
+          fi
+          if [ "$can_upload" = false ]; then
+            echo "::warning::Release $TAG 不存在，且当前分支（$GITHUB_REF）不是默认分支；先由默认分支 $DEFAULT_BRANCH 发布。本次只打包。"
+            ls -lh dist
             exit 0
           fi
-          ver="${BASH_REMATCH[1]}"
-          mc="${BASH_REMATCH[3]}"
-          echo "tag=$ver" >> "$GITHUB_OUTPUT"
-          echo "mc=$mc" >> "$GITHUB_OUTPUT"
-          echo "游戏版本=$mc，tag=$ver"
 
-      - name: Build package
-        id: build
-        if: steps.parse.outputs.tag != ''
-        env:
-          TAG: ${{ steps.parse.outputs.tag }}
-          MC: ${{ steps.parse.outputs.mc }}
-        run: |
-          file="jkbw.${TAG}.For.${MC}.zip"
-          git archive --format=zip -o "$file" HEAD
-          echo "file=$file" >> "$GITHUB_OUTPUT"
-          ls -l "$file"
-
-      - name: Extract release notes
-        if: steps.parse.outputs.tag != ''
-        env:
-          TAG: ${{ steps.parse.outputs.tag }}
-        run: |
-          awk -v ver="$TAG" '
-            !grab && (index($0, "## " ver " ") == 1 || $0 == "## " ver) { grab = 1; print; next }
-            grab && index($0, "## ") == 1 { exit }
-            grab { print }
-          ' update_log.md > notes.md
-          if [ ! -s notes.md ]; then
-            echo "update_log.md 里没有 $TAG 的一节，改用最新一节。"
-            awk '
-              index($0, "## ") == 1 { n++ }
-              n >= 2 { exit }
-              n == 1 { print }
-            ' update_log.md > notes.md
-          fi
-          echo "—— release notes ——"
-          head -n 20 notes.md
-
-      - name: Publish
-        if: steps.parse.outputs.tag != ''
-        env:
-          TAG: ${{ steps.parse.outputs.tag }}
-          FILE: ${{ steps.build.outputs.file }}
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            echo "Release $TAG 已存在，上传资产 $FILE"
-            gh release upload "$TAG" "$FILE" --clobber
-          elif [[ "$GITHUB_REF" == "refs/heads/main" ]]; then
-            echo "新建 Release $TAG"
-            gh release create "$TAG" "$FILE" --title "$TAG" --notes-file notes.md
-          else
-            echo "::error::Release $TAG 尚未由 main 创建；分支推送只上传到已有 Release。"
+          mkdir -p dist/upload
+          assets=()
+          for f in dist/*.zip; do
+            [ -f "$f" ] || continue
+            name="$(basename "$f" .zip).${TAG}.For.${MC}.zip"
+            cp "$f" "dist/upload/$name"
+            assets+=("dist/upload/$name")
+          done
+          if [ "${#assets[@]}" -eq 0 ]; then
+            echo "::error::没有可发布的压缩包。"
             exit 1
+          fi
+
+          notes="dist/upload/notes.md"
+          if [ -f update_log.md ]; then
+            tr -d '\r' < update_log.md > dist/upload/update_log.txt
+            awk -v ver="$TAG" '
+              !grab && (index($0, "## " ver " ") == 1 || $0 == "## " ver) { grab = 1; print; next }
+              grab && index($0, "## ") == 1 { exit }
+              grab { print }
+            ' dist/upload/update_log.txt > "$notes"
+          fi
+          if [ ! -s "$notes" ]; then
+            {
+              echo "## $TAG"
+              echo
+              echo "- 游戏版本：\`$MC\`"
+              echo "- 构建提交：\`$COMMIT_SHA\`"
+              echo "- 构建日志：$RUN_URL"
+              echo
+              echo "本次产物："
+              for a in "${assets[@]}"; do
+                echo "- \`$(basename "$a")\`"
+              done
+            } > "$notes"
+          fi
+          echo "—— 发布说明 ——"
+          head -n 20 "$notes"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG 已存在，覆盖上传资产。"
+            gh release upload "$TAG" "${assets[@]}" --clobber
+          else
+            echo "新建 Release $TAG。"
+            gh release create "$TAG" "${assets[@]}" \
+              --target "$COMMIT_SHA" --title "$TAG" --notes-file "$notes"
           fi

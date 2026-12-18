@@ -1,29 +1,29 @@
 setblock 10110218 6 10110222 light_blue_shulker_box[facing=north]{Items: [\
-{Slot: 0b, id: "dragon_breath", count: 1, components: {custom_data: {jkbw: ["shop", "team", "dragon"]}}}, \
-{Slot: 9b, id: "dragon_breath", count: 1, components: {custom_data: {jkbw: ["shop", "team", "dragon"]}}}, \
-{Slot: 1b, id: "beacon", count: 1, components: {custom_data: {jkbw: ["shop", "team", "healing"]}}}, \
-{Slot: 10b, id: "beacon", count: 1, components: {custom_data: {jkbw: ["shop", "team", "healing"]}}}, \
-{Slot: 2b, id: "diamond_sword", count: 1, components: {custom_data: {jkbw: ["shop", "team", "sharpness"]}, attribute_modifiers: []}}, \
-{Slot: 11b, id: "diamond_sword", count: 1, components: {custom_data: {jkbw: ["shop", "team", "sharpness"]}, attribute_modifiers: []}}, \
-{Slot: 3b, id: "golden_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "haste"]}, attribute_modifiers: []}}, \
-{Slot: 12b, id: "golden_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "haste"]}, attribute_modifiers: []}}, \
-{Slot: 4b, id: "furnace", count: 1, components: {custom_data: {jkbw: ["shop", "team", "res"]}}}, \
-{Slot: 13b, id: "furnace", count: 1, components: {custom_data: {jkbw: ["shop", "team", "res"]}}}, \
-{Slot: 5b, id: "diamond_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "team", "protect"]}, attribute_modifiers: []}}, \
-{Slot: 14b, id: "diamond_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "team", "protect"]}, attribute_modifiers: []}}, \
-{Slot: 6b, id: "piston", count: 1, components: {custom_data: {jkbw: ["shop", "team", "knockback"]}}}, \
-{Slot: 15b, id: "piston", count: 1, components: {custom_data: {jkbw: ["shop", "team", "knockback"]}}}, \
-{Slot: 7b, id: "diamond_hoe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "deadshot"]}, attribute_modifiers: []}}, \
-{Slot: 16b, id: "diamond_hoe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "deadshot"]}, attribute_modifiers: []}}, \
-{Slot: 18b, id: "red_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "red"]}}}, \
-{Slot: 19b, id: "blue_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "blue"]}}}, \
-{Slot: 20b, id: "green_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "green"]}}}, \
-{Slot: 21b, id: "yellow_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "yellow"]}}}, \
-{Slot: 22b, id: "cyan_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "cyan"]}}}, \
-{Slot: 23b, id: "white_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "white"]}}}, \
-{Slot: 24b, id: "pink_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "pink"]}}}, \
-{Slot: 25b, id: "gray_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "gray"]}}}, \
-{Slot: 26b, id: "light_blue_stained_glass_pane", count: 1, components: {custom_data: {jkbw: ["shop"]}}}, \
+{Slot: 0b, id: "dragon_breath", count: 1, components: {custom_data: {jkbw: ["shop", "team", "dragon"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 9b, id: "dragon_breath", count: 1, components: {custom_data: {jkbw: ["shop", "team", "dragon"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 1b, id: "beacon", count: 1, components: {custom_data: {jkbw: ["shop", "team", "healing"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 10b, id: "beacon", count: 1, components: {custom_data: {jkbw: ["shop", "team", "healing"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 2b, id: "diamond_sword", count: 1, components: {custom_data: {jkbw: ["shop", "team", "sharpness"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 11b, id: "diamond_sword", count: 1, components: {custom_data: {jkbw: ["shop", "team", "sharpness"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 3b, id: "golden_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "haste"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 12b, id: "golden_pickaxe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "haste"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 4b, id: "furnace", count: 1, components: {custom_data: {jkbw: ["shop", "team", "res"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 13b, id: "furnace", count: 1, components: {custom_data: {jkbw: ["shop", "team", "res"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 5b, id: "diamond_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "team", "protect"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 14b, id: "diamond_chestplate", count: 1, components: {custom_data: {jkbw: ["shop", "team", "protect"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 6b, id: "piston", count: 1, components: {custom_data: {jkbw: ["shop", "team", "knockback"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 15b, id: "piston", count: 1, components: {custom_data: {jkbw: ["shop", "team", "knockback"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 7b, id: "diamond_hoe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "deadshot"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 16b, id: "diamond_hoe", count: 1, components: {custom_data: {jkbw: ["shop", "team", "deadshot"]}, attribute_modifiers: [], tooltip_display: {split_lines: false}}}, \
+{Slot: 18b, id: "red_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "red"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 19b, id: "blue_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "blue"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 20b, id: "green_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "green"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 21b, id: "yellow_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "yellow"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 22b, id: "cyan_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "cyan"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 23b, id: "white_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "white"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 24b, id: "pink_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "pink"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 25b, id: "gray_wool", count: 1, components: {custom_data: {jkbw: ["shop", "compass", "gray"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 26b, id: "light_blue_stained_glass_pane", count: 1, components: {custom_data: {jkbw: ["shop"]}, tooltip_display: {split_lines: false}}}, \
 ]}
 
 execute positioned 10110218 6 10110222 run function jkbw:state/0/shop/set/5/refresh {pre: '', res: 'translate: "item.minecraft.diamond"', A1: 0, A2: 9, item: 'dragon', desc: 'effect.minecraft.strength'}

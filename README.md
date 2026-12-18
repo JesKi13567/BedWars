@@ -1,5 +1,5 @@
 # JK's BedWars ToolPack -- 起床战争工具包
-## v1.2.3 for MC26.3
+## v1.2.4 for MC26.3-26.4.x
 - [简体中文](#zh_cn)
 - [English](#en_us)
 
@@ -102,15 +102,15 @@ This datapack delivers feature-rich BedWars gameplay. Server admins can start th
 2. For singleplayer: Enter the world now (re‑enter if already loaded).
 For servers: Start the server now (restart if already running).
 3. Type `/reload` or `/function #load` to open the menu.
-4. Note: This datapack only support the overworld dimension.
+4. Note: This datapack only supports the Overworld dimension.
 
 ### About Compatibility
 - Definition: The update log is marked "compatible", the current world save has installed and run an older version of the datapack, and a new version of the datapack is to be installed.
 - Operation: Enter the game, reselect the language, then run: `/function jkbw:compatibility`.
 
 ### Feature List
-1. Support Simplified Chinese and English.
-2. Support max 8 teams & 64 players.
+1. Supports Simplified Chinese and English.
+2. Supports max 8 teams & 64 players.
 3. Place items using spawn eggs.
 4. All non-durable items have a maximum stack size of 64.
 5. There is a Test Mode, available for solo play and free shopping.
@@ -120,29 +120,29 @@ For servers: Start the server now (restart if already running).
 ##### Map Related
 |Option|Description|Notes|
 |-|-|-|
-|Clean|Clean up the blocks from players.|Refer to the "How2use" in the datapack for blocks that will be cleaned.|
-|Convert|Convert clean-blocks to others.|Recommended to click before running the map for the first time.|
-|Rotate|Automatically rotates maps after each game ends.|Requires multi-maps first, configured in the "Control Panel".|
+|Clean|Clean up blocks placed by players.|Refer to "How2use" in the datapack for the blocks that will be cleaned.|
+|Convert|Turn Clean-blocks into other blocks.|Recommended after building the map, before running it for the first time.|
+|Rotate|Automatically rotates maps after each game ends.|Requires multiple maps to be set in the "Control Panel" first.|
 
 ##### "Control Panel"
 |Option|Description|
 |-|-|
 |Container Chunk|You can adjust shop prices, enable Rotating Items & change max tier of Team Upgrades here.|
-|Map Rotation|Input map list manually and enable the switch to activate.|
-|Set Period|Settings of game phase timers.|
+|Map Rotation|Enter the map list, set it, and turn rotation on to activate.|
+|Set Period|Settings for the time intervals (in seconds) between game phases.|
 |Others|Controls whether corresponding items appear or display differently in the shop.|
 
 #### Player Settings
-Around the Global Point, admins can block these settings by placing blocks.
+Admins can block these settings by placing blocks near the Global Point.
 
 |Settings|Optional Values|Notes|
 |-|-|-|
 |Bed Type|Default / Covered / Cake|Covered means some blocks cover the bed.|
-|Resource Speed|0.5 ~ 2.0|The num means ratio, this setting is useless in URF.|
-|Attack Speed|1.8- / 1.9+|The num is the version of Minecraft, corresponding to the attack mechanism.|
-|Team Count|2 ~ 8|The max num cannot exceed the limit of the current map.|
-|Team Distribute|Random / Manual|The Manual has no team size balance.|
-|Set Time|Morning / Noon / Night / Midnight|You can select day or night, and day-night cycle.|
+|Resource Speed|0.5 ~ 2.0|The number is a multiplier; this setting has no effect in URF.|
+|Attack Speed|1.8- / 1.9+|The number refers to the Minecraft version and selects the corresponding attack-speed mechanic.|
+|Team Count|2 ~ 8|The maximum cannot exceed the current map's team limit.|
+|Team Distribution|Random / Manual|Manual has no team size balance.|
+|Set Time|Morning / Noon / Night / Midnight|You can also freeze or resume the day-night cycle.|
 |Resource Mode|(See below)| \ |
 |Experimental Mode|(See below)| \ |
 
@@ -150,20 +150,20 @@ Around the Global Point, admins can block these settings by placing blocks.
 ##### Resource Mode
 |Type|Description|
 |-|-|
-|Classic / Xp|Players have full Leather set, carrying Wooden Sword & Compass on spawn. They can store their private items, buying rotating items & team benefits via shops.|
-|URF (Ultra Rapid Fire)|Players carry nothing on spawn, only lose half levels after death. They can buy team chests but no team benefits via shops, all weapons & armor have durability. As the game progresses, players will gradually improve their Max Health, and will unlock Wither Bow in the final game stage.|
+|Classic / XP|Players start with a full Leather set, carrying a Wooden Sword & Compass on spawn. They can store private items and buy Rotating Items & Team Benefits in shops.|
+|URF|(Ultra Rapid Fire) Players carry nothing on spawn and only lose half their levels after death. They can buy team chests in shops but not Team Benefits; all weapons & armor have durability. As the game progresses, players gradually improve their Max Health and unlock the Wither Bow in the final game stage.|
 
-About shop buying, the classic uses items, while others use experience levels.
+For shop purchases, Classic uses resource items, while the other modes use experience levels.
 
 ##### Experimental Mode
 |Type|Description|
 |-|-|
 |Disabled| \ |
-|Blitz|All Resource Points are at max level, Obsidian/Ender Chest cannot be bought, Ender Pearl has lower price, has auto-bridging.|
+|Blitz|All Resource Points are at max level, Obsidian/Ender Chest cannot be bought, and Ender Pearl has a lower price. Auto-bridging is enabled.|
 |No Jumps|Players cannot jump, but can step up 3 blocks.|
 |Lilliput|Set players' Scale to 1/2.|
-|Beds of Fortune|Shops and Resource Points are banned. For every 5 seconds, players will get random shop loots freely (team updates not included).|
-|Patpat|Set both players' Entity & Block Interaction Range to 32.|
+|Beds of Fortune|Shops and Resource Points are banned. Every 5 seconds, players receive free random shop loot (team upgrades not included).|
+|Patpat|Set players' Entity Interaction Range & Block Interaction Range to 32.|
 |Color Blind|All players have the same white name tags, armor, and blocks.|
 |Armed|All bows are replaced with guns.|
 |Zero Friction|All players have no friction.|

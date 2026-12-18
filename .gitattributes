@@ -5,7 +5,9 @@
 *.json       text eol=crlf
 *.mcmeta     text eol=crlf
 *.md         text eol=crlf
+*.yml        text eol=crlf
 
+*.dat binary
 *.nbt binary
 *.png binary
 

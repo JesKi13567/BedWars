@@ -1,19 +1,19 @@
 setblock 10110220 6 10110222 black_shulker_box[facing=north]{Items: [\
-{Slot: 0b, id: "chest", count: 1, components: {custom_data: {jkbw: ["shop", "item", "tower"]}}}, \
-{Slot: 1b, id: "snowball", count: 1, components: {custom_data: {jkbw: ["shop", "item", "silverfish"]}}}, \
-{Slot: 2b, id: "fire_charge", count: 1, components: {custom_data: {jkbw: ["shop", "item", "fireball"]}}}, \
-{Slot: 3b, id: "iron_golem_spawn_egg", count: 1, components: {custom_data: {jkbw: ["shop", "item", "iron_golem"]}}}, \
-{Slot: 4b, id: "golden_apple", count: 1, components: {custom_data: {jkbw: ["shop", "item", "golden_apple"]}}}, \
-{Slot: 5b, id: "sponge", count: 4, components: {custom_data: {jkbw: ["shop", "item", "sponge"]}}}, \
-{Slot: 6b, id: "water_bucket", count: 1, components: {custom_data: {jkbw: ["shop", "item", "water"]}}}, \
-{Slot: 7b, id: "blaze_rod", count: 1, components: {custom_data: {jkbw: ["shop", "item", "platform"]}}}, \
-{Slot: 8b, id: "egg", count: 1, components: {custom_data: {jkbw: ["shop", "item", "egg"]}}}, \
-{Slot: 9b, id: "tnt", count: 1, components: {custom_data: {jkbw: ["shop", "item", "tnt"]}}}, \
-{Slot: 10b, id: "tnt", count: 1, components: {custom_data: {jkbw: ["shop", "item", "tnt"]}}}, \
-{Slot: 11b, id: "ender_pearl", count: 1, components: {custom_data: {jkbw: ["shop", "item", "pearl"]}}}, \
-{Slot: 12b, id: "ender_pearl", count: 1, components: {custom_data: {jkbw: ["shop", "item", "pearl"]}}}, \
-{Slot: 13b, id: "wind_charge", count: 1, components: {custom_data: {jkbw: ["shop", "item", "wind_charge"]}}}, \
-{Slot: 14b, id: "happy_ghast_spawn_egg", count: 1, components: {custom_data: {jkbw: ["shop", "item", "happy_ghast"]}}}, \
+{Slot: 0b, id: "chest", count: 1, components: {custom_data: {jkbw: ["shop", "item", "tower"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 1b, id: "snowball", count: 1, components: {custom_data: {jkbw: ["shop", "item", "silverfish"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 2b, id: "fire_charge", count: 1, components: {custom_data: {jkbw: ["shop", "item", "fireball"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 3b, id: "iron_golem_spawn_egg", count: 1, components: {custom_data: {jkbw: ["shop", "item", "iron_golem"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 4b, id: "golden_apple", count: 1, components: {custom_data: {jkbw: ["shop", "item", "golden_apple"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 5b, id: "sponge", count: 4, components: {custom_data: {jkbw: ["shop", "item", "sponge"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 6b, id: "water_bucket", count: 1, components: {custom_data: {jkbw: ["shop", "item", "water"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 7b, id: "blaze_rod", count: 1, components: {custom_data: {jkbw: ["shop", "item", "platform"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 8b, id: "egg", count: 1, components: {custom_data: {jkbw: ["shop", "item", "egg"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 9b, id: "tnt", count: 1, components: {custom_data: {jkbw: ["shop", "item", "tnt"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 10b, id: "tnt", count: 1, components: {custom_data: {jkbw: ["shop", "item", "tnt"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 11b, id: "ender_pearl", count: 1, components: {custom_data: {jkbw: ["shop", "item", "pearl"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 12b, id: "ender_pearl", count: 1, components: {custom_data: {jkbw: ["shop", "item", "pearl"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 13b, id: "wind_charge", count: 1, components: {custom_data: {jkbw: ["shop", "item", "wind_charge"]}, tooltip_display: {split_lines: false}}}, \
+{Slot: 14b, id: "happy_ghast_spawn_egg", count: 1, components: {custom_data: {jkbw: ["shop", "item", "happy_ghast"]}, tooltip_display: {split_lines: false}}}, \
 ]}
 
 item modify block 10110220 6 10110222 container.0 {type: "set_name", entity: "this", name: \
